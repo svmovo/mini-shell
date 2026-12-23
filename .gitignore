@@ -1,0 +1,12 @@
+# build output
+shell
+lex.yy.c
+y.tab.c
+y.tab.h
+*.o
+
+# runtime output
+shell.log
+out
+out2
+err
